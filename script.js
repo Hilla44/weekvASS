@@ -54,12 +54,25 @@ console.log(multiply(4,3,9));
 console.log(multiply(4,7,9));
 console.log(multiply(4,3,9));
 
+function gatherData(name, age, state, country){
+    alert( "My name is "+ name + " I am " + age + " years old and I am from " + state + " in " + country + "." );
+}
+
+(gatherData('Hillary Kore','24','Nairobi','Kenya'));
+
+
 // DOM - Document object Model
 /* getElementById()
 queryselector()
 queryselectorALL()
  */
 function ChangeText(){
+    let btn = document.getElementById("btn");
+   // btn.textContent = "You clicked me!";
+   btn.style.display = "block";  // or some valid display value
+
+
+   // btn.style.display = "You clicked me!";
     let title = document.getElementById("title");
     title.textContent= "Hello Web Module 5 Assignment!"
     title.style.color= "red"
@@ -68,3 +81,4 @@ function ChangeText(){
     newDiv.textContent = 'Hey I was never here before and after creating document';
     document.body.appendChild(newDiv);
 }
+
